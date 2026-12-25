@@ -1,0 +1,201 @@
+{
+  "source": "synthetic",
+  "intervalSeconds": 15,
+  "runs": [
+    {
+      "scenario": "normal",
+      "ltft": [
+        3.3,
+        3.56,
+        3.7,
+        3.63,
+        3.4,
+        3.12,
+        2.93,
+        2.92,
+        3.1,
+        3.38,
+        3.62,
+        3.7,
+        3.58,
+        3.33,
+        3.06,
+        2.91,
+        2.95,
+        3.17,
+        3.45,
+        3.66,
+        3.69,
+        3.52,
+        3.25,
+        3.0,
+        2.9,
+        3.0,
+        3.25,
+        3.52,
+        3.69,
+        3.66,
+        3.45,
+        3.17,
+        2.95,
+        2.91,
+        3.06,
+        3.33,
+        3.58,
+        3.7,
+        3.62,
+        3.38
+      ],
+      "status": "normal",
+      "rules": [],
+      "comparable": 40,
+      "trend": {}
+    },
+    {
+      "scenario": "degradacao",
+      "ltft": [
+        3.5,
+        4.1,
+        4.56,
+        4.83,
+        4.94,
+        4.99,
+        5.13,
+        5.45,
+        5.97,
+        6.58,
+        7.15,
+        7.57,
+        7.78,
+        7.86,
+        7.92,
+        8.11,
+        8.49,
+        9.04,
+        9.65,
+        10.19,
+        10.55,
+        10.72,
+        10.78,
+        10.87,
+        11.1,
+        11.53,
+        12.11,
+        12.72,
+        13.22,
+        13.53,
+        13.65,
+        13.7,
+        13.82,
+        14.11,
+        14.59,
+        15.19,
+        15.78,
+        16.23,
+        16.48,
+        16.58
+      ],
+      "status": "attention",
+      "rules": [
+        "LTFT-TREND"
+      ],
+      "comparable": 40,
+      "trend": {
+        "early_pct": 4.49,
+        "late_pct": 15.81,
+        "delta_pp": 11.32
+      }
+    },
+    {
+      "scenario": "falha",
+      "ltft": [
+        3.5,
+        4.23,
+        4.82,
+        5.22,
+        5.45,
+        5.63,
+        5.9,
+        6.35,
+        6.99,
+        7.73,
+        8.43,
+        8.98,
+        9.32,
+        9.53,
+        9.72,
+        10.03,
+        10.54,
+        11.22,
+        11.96,
+        12.63,
+        13.12,
+        13.41,
+        13.6,
+        13.81,
+        14.18,
+        14.74,
+        15.45,
+        16.18,
+        16.81,
+        17.24,
+        17.5,
+        17.68,
+        17.92,
+        18.34,
+        18.95,
+        19.68,
+        20.4,
+        20.98,
+        21.36,
+        21.58
+      ],
+      "status": "attention",
+      "rules": [
+        "LTFT-TREND",
+        "DTC-P0171"
+      ],
+      "comparable": 40,
+      "trend": {
+        "early_pct": 4.81,
+        "late_pct": 20.49,
+        "delta_pp": 15.68
+      }
+    }
+  ],
+  "comparisons": {
+    "same": {
+      "comparable": true,
+      "metrics": {
+        "ltft_pct": {
+          "left": 3.327,
+          "right": 10.027
+        },
+        "stft_pct": {
+          "left": 1.827,
+          "right": 5.165
+        },
+        "rpm": {
+          "left": 770.348,
+          "right": 770.348
+        },
+        "coolant_c": {
+          "left": 90.5,
+          "right": 90.5
+        }
+      }
+    },
+    "ac": {
+      "comparable": false,
+      "reason": "operating regime or A/C state differ"
+    },
+    "short": {
+      "comparable": false,
+      "reason": "insufficient comparable valid samples"
+    },
+    "other": {
+      "comparable": false,
+      "reason": "operating regime or A/C state differ"
+    }
+  }
+}
