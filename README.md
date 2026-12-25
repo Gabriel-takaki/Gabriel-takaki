@@ -2,17 +2,17 @@
 
 [Português](./README.pt-BR.md) · [LinkedIn ↗](https://www.linkedin.com/in/gabriel-felipe-takaki-/)
 
-I’m a hands-on **Tech Lead at Grupo Único**. I work with my team to turn operational problems into software, from the first API contract to the screen people use on the job.
+I’m a **Tech Lead at Grupo Único**. My work spans search APIs, ERP integrations and desktop tools. Here’s one decision behind a product search API I worked on with a team.
 
-## Kitcheck · Can you pick the whole kit?
+## Product search · Why did four matches turn into two?
 
-A work order needs two bearings. One is on the shelf. The first search result shows eight more, all with the wrong part number. Try moving the right one from another stockroom, then let a second order take the last sensor.
+I implemented text and vector search, ranking and barcode matching in a **Node.js and PostgreSQL** project. In the recorded example below, one product has no matching ERP record. A second has zero stock. Both disappear from the response for different reasons.
 
-[![Open Kitcheck. A roller conveyor needs one more bearing.](https://raw.githubusercontent.com/Gabriel-takaki/catalog-search-lab/main/media/kitcheck-en.png)](https://gabriel-takaki.github.io/catalog-search-lab/?lang=en)
+[![See why four catalog matches produce two results. Recorded run with fictional data.](https://raw.githubusercontent.com/Gabriel-takaki/catalog-search-case-study/main/media/flow-en.png)](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=en)
 
-[**Run the simulation ↗**](https://gabriel-takaki.github.io/catalog-search-lab/?lang=en) · [TypeScript source](https://github.com/Gabriel-takaki/catalog-search-lab) · [Inventory tests](https://github.com/Gabriel-takaki/catalog-search-lab/blob/main/src/kit.test.ts)
+[**Explore the 10 recorded queries ↗**](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=en) · [Compare a typo and a size change](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=en&view=rank&case=1) · [Read the engineering case](https://github.com/Gabriel-takaki/catalog-search-case-study)
 
-This is an independent prototype with fictional inventory. The tests walk every possible sequence in this scenario and check where each unit went.
+The original modules ran locally with fictional products and a mock ERP. This portfolio page shows recorded text search results. The application and its data remain private.
 
 ## Other engineering work
 

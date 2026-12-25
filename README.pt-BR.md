@@ -2,17 +2,17 @@
 
 [English](./README.md) · [LinkedIn ↗](https://www.linkedin.com/in/gabriel-felipe-takaki-/)
 
-Sou **Tech Lead no Grupo Único** e continuo escrevendo código. Trabalho com o time para transformar problemas de operação em software, desde o contrato da API até a tela que as pessoas usam no dia a dia.
+Sou **Tech Lead no Grupo Único**. Desenvolvo APIs de busca, integrações com ERPs e ferramentas desktop. Abaixo, mostro uma decisão técnica de um projeto de busca que desenvolvi em equipe.
 
-## Kitcheck · Dá para separar o kit inteiro?
+## Busca de produtos · Por que a API retornou dois dos quatro itens?
 
-Uma ordem de serviço pede dois rolamentos. Há um na prateleira. O primeiro resultado da busca mostra outros oito com o código errado. Experimente transferir a peça certa de outro depósito e simule uma segunda ordem retirando o último sensor.
+Implementei busca textual e vetorial, ordenação de resultados e cruzamento por código de barras em um projeto com **Node.js e PostgreSQL**. Na consulta abaixo, um produto ficou de fora porque não apareceu na resposta do ERP. Outro tinha estoque zerado.
 
-[![Abrir o Kitcheck. Falta um rolamento na esteira.](https://raw.githubusercontent.com/Gabriel-takaki/catalog-search-lab/main/media/kitcheck-pt.png)](https://gabriel-takaki.github.io/catalog-search-lab/?lang=pt)
+[![Ver por que quatro itens do catálogo viraram dois resultados. Execução gravada com dados fictícios.](https://raw.githubusercontent.com/Gabriel-takaki/catalog-search-case-study/main/media/flow-pt.png)](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=pt)
 
-[**Abrir a simulação ↗**](https://gabriel-takaki.github.io/catalog-search-lab/?lang=pt) · [Código em TypeScript](https://github.com/Gabriel-takaki/catalog-search-lab/blob/main/README.pt-BR.md) · [Testes de estoque](https://github.com/Gabriel-takaki/catalog-search-lab/blob/main/src/kit.test.ts)
+[**Explorar as 10 consultas gravadas ↗**](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=pt) · [Comparar grafia e volume](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=pt&view=rank&case=1) · [Ler o estudo técnico](https://github.com/Gabriel-takaki/catalog-search-case-study/blob/main/README.pt-BR.md)
 
-Este é um protótipo independente com estoque fictício. Os testes percorrem todas as sequências possíveis desse cenário e conferem o destino de cada unidade.
+Os módulos originais rodaram localmente com produtos fictícios e um ERP simulado. A página do portfólio exibe resultados gravados da busca textual. A aplicação e seus dados continuam privados.
 
 ## Outros projetos
 
