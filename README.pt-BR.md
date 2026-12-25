@@ -2,17 +2,25 @@
 
 [English](./README.md) · [LinkedIn ↗](https://www.linkedin.com/in/gabriel-felipe-takaki-/)
 
-Sou **Tech Lead no Grupo Único**. Desenvolvo APIs de busca, integrações com ERPs e ferramentas desktop. Abaixo, mostro uma decisão técnica de um projeto de busca que desenvolvi em equipe.
+Sou **Tech Lead no Grupo Único**. Trabalho com busca de produtos, integrações com ERPs e software de atendimento. No meu projeto pessoal CarScan, estudo como comparar sinais do mesmo veículo ao longo do tempo.
 
-## Busca de produtos · Por que a API retornou dois dos quatro itens?
+## CarScan · Quando vale a pena comparar duas sessões?
 
-Implementei busca textual e vetorial, ordenação de resultados e cruzamento por código de barras em um projeto com **Node.js e PostgreSQL**. Na consulta abaixo, um produto ficou de fora porque não apareceu na resposta do ERP. Outro tinha estoque zerado.
+Desenvolvi um protótipo em **Python e FastAPI** que decodifica respostas OBD-II, registra as condições de cada sessão e mostra quais leituras motivaram um alerta. Um teste simples explica a ideia. Reenviei as mesmas 40 leituras mudando apenas o estado informado do ar-condicionado. A API recusou a comparação.
 
-[![Ver por que quatro itens do catálogo viraram dois resultados. Execução gravada com dados fictícios.](https://raw.githubusercontent.com/Gabriel-takaki/catalog-search-case-study/main/media/flow-pt.png)](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=pt)
+[![Duas séries sintéticas de LTFT. A média da sessão de tendência subiu 11,32 pontos percentuais entre as janelas inicial e final.](./assets/carscan-pt.png)](https://gabriel-takaki.github.io/Gabriel-takaki/?lang=pt)
 
-[**Explorar as 10 consultas gravadas ↗**](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=pt) · [Comparar grafia e volume](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=pt&view=rank&case=1) · [Ler o estudo técnico](https://github.com/Gabriel-takaki/catalog-search-case-study/blob/main/README.pt-BR.md)
+[**Explorar as sessões ↗**](https://gabriel-takaki.github.io/Gabriel-takaki/?lang=pt) · [Código do CarScan](https://github.com/Gabriel-takaki/carscan-vigia) · [Regras de análise](https://github.com/Gabriel-takaki/carscan-vigia/blob/main/apps/api/carscan/condition.py) · [Testes](https://github.com/Gabriel-takaki/carscan-vigia/tree/main/apps/api/tests)
 
-Os módulos originais rodaram localmente com produtos fictícios e um ERP simulado. A página do portfólio exibe resultados gravados da busca textual. A aplicação e seus dados continuam privados.
+A visualização do portfólio reproduz execuções locais da v0.2 com dados sintéticos. A validação em veículo real segue em aberto.
+
+## Busca de produtos · Por que quatro itens viraram dois?
+
+Em um projeto de equipe, implementei busca textual e vetorial, ordenação de resultados e cruzamento com o ERP pelo código de barras em **Node.js e PostgreSQL**. Na busca por “sabonete”, um produto ficou fora da resposta por falta de estoque e outro por não ter registro correspondente no ERP.
+
+[**Explorar as 10 consultas ↗**](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=pt) · [Comparar grafia e volume](https://gabriel-takaki.github.io/catalog-search-case-study/?lang=pt&view=rank&case=1) · [Estudo técnico](https://github.com/Gabriel-takaki/catalog-search-case-study/blob/main/README.pt-BR.md)
+
+Os módulos originais de busca textual rodaram localmente com catálogo fictício e ERP simulado. O código da aplicação e os dados operacionais permanecem privados.
 
 ## Outros projetos
 
