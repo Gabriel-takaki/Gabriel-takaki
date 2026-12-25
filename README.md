@@ -1,24 +1,15 @@
-<h1 align="center">Olá 👋, eu sou Gabriel Takaki</h1>
+![Gabriel Takaki · Tech Lead no Grupo Único](./assets/gabriel-takaki.png)
 
+Lidero o desenvolvimento de software no **Grupo Único** e continuo escrevendo código. Trabalho com o time para definir a arquitetura, dividir entregas e integrar aplicações web e desktop a APIs e serviços de IA.
 
-- tech lead 
+Uma pergunta que orienta meu trabalho é **qual parte da decisão cabe ao modelo e qual precisa ficar no sistema?** Na busca de produtos, por exemplo, a IA pode interpretar “café para moer”. Quem determina o preço e a disponibilidade é o catálogo da loja.
 
+## Projetos e decisões técnicas
 
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gabriel-takaki" alt="gabriel-takaki" /></a> </p> -->
+| Projeto | O que você pode explorar |
+| --- | --- |
+| [**Busca de produtos com IA**](https://github.com/Gabriel-takaki/catalog-search-lab) | Como preservar preço e estoque mesmo quando o classificador devolve IDs inválidos. Demonstração em TypeScript com [oito testes](https://github.com/Gabriel-takaki/catalog-search-lab/blob/main/search.test.ts). |
+| **Buddy** · [Servidor](https://github.com/Gabriel-takaki/falaAiServer) e [interface](https://github.com/Gabriel-takaki/buddyClient) | Como processar uma conversa em inglês por voz e entregar correções sem esperar a síntese de áudio. Node.js, Angular, Web Audio e Socket.IO. |
+| [**Backup de atendimentos**](./projetos/backup-de-atendimentos.md) | Como consultar um histórico local e recuperar uma conversa com seus anexos. Estudo de arquitetura de um aplicativo em Electron e Angular. |
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/gabriel-felipe-takaki-/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gabriel-felipe-takaki-/" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/gabrieltakaki_/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/gabrieltakaki_/" height="30" width="40" /></a>
-</p>
-
-
-
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gabriel-takaki&show_icons=true&locale=en&layout=compact" alt="gabriel-takaki" /></p> -->
-
-<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gabriel-takaki&show_icons=true&locale=en" alt="gabriel-takaki" /></p> -->
-
-
-
-
-
+[**Conversar pelo LinkedIn ↗**](https://www.linkedin.com/in/gabriel-felipe-takaki-/)
